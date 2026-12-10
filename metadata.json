@@ -1,0 +1,6 @@
+{
+  "name": "Iqlipse Nova — Unofficial Artist Portfolio Concept",
+  "description": "An editorial portfolio concept dedicated to Indian independent singer-songwriter Iqlipse Nova (Deepanshu Raj), featuring discography, visual essays, career timeline, and verified streaming links.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

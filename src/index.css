@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-obsidian: #090909;
+  --color-charcoal: #171411;
+  --color-darkbronze: #30251D;
+  --color-bronze: #A9825C;
+  --color-champagne: #D8C5A9;
+  --color-ivory: #F2EEE7;
+}
+
+@layer base {
+  html {
+    background-color: #090909;
+    color: #F2EEE7;
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #090909;
+  }
+
+  /* Subtle black-and-bronze scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #090909;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #30251D;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #A9825C;
+  }
+}
+
+.editorial-hairline {
+  border-color: rgba(169, 130, 92, 0.22);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
